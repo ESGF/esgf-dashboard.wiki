@@ -13,7 +13,7 @@ metrics information (i.e. service availability, failure type, etc.) about the
 P2P infrastructure. The dashboard catalog (back-end part) is a new part of the
 esgcet database modeling the most relevant dashboard-related concepts. A new
 namespace has been created to properly manage the new tables</p>
-<p><img alt="ESGF architecture diagram" src="media/images/dashboardarch.png"></p>
+<p><img alt="ESGF architecture diagram" src="http://aims.llnl.gov/esgf-site/media/images/dashboardarch.png"></p>
 <h3>Usage</h3>
 <h4>Configuring the Dashboard</h4>
 <p>The dashboard does not require any configuration.
