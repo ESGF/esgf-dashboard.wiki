@@ -5,7 +5,7 @@ Welcome to the esgf-dashboard wiki!<div class="container" id="top">
 "monitoring-based" features. It extends the data node by providing a back-end
 monitoring system and a front-end user interface for monitoring purposes.</p>
 <h3>Architecture</h3>
-<p>The dashboard module consists of three major components: the user interface, the
+<p>The module consists of three major components: the user interface, the
 information provider and the dashboard catalog. The user interface (front-end
 part) provides several views at different levels (global, peer group, host and
 service). The information provider (back-end part) periodically collects the
