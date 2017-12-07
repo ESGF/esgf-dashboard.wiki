@@ -7,7 +7,7 @@ Welcome to the esgf-dashboard wiki!<div class="container" id="top">
 <p>At the data node level, it retrieves the THREDDS web catalog downloads information, discovers the related metadata from the SOLR service on the reference ESGF index node and aggregates the data into the storage database. At the collector node level, instead, the Information Provider federates the local statistics by querying the ESGF REST APIs service of a set of data nodes.</p>
 <p>An extension of the esgcet database was required to properly catalog a huge collection of data and to extract relevant and reliable information to be used as solid support for decision-makers. To this purpose, the data warehouse, supporting the Information Provider, includes not only logging information but also project-specific metadata, geolocation of the clients, status of the published datasets and so on.</p>
 <p>All the downloads information gathered on the data nodes are properly processed by an Extraction-Transformation-Loading (ETL) system included in the ESGF Dashboard and ingested into the data warehouse to be collected through the ESGF REST APIs service by the reference collector node.</p>
-<h4><a href="https://github.com/ESGF/esgf-stats-api">esgf-stats-api repository →</a></h4>
+<h4><a href="https://github.com/ESGF/esgf-stats-api">esgf-stats-api github repository →</a></h4>
 <h3>Dashboard user interface</h3>
 <p>The system offers an analytics web interface enriched with a set of simple and attractive graphical widgets (e.g. charts, maps, reports) giving the users a comprehensive view about data usage statistics.</p>
 <p>The ESGF Dashboard UI is as web application installed on a collector node through which the user can access the different metrics/statistics.</p>
@@ -18,5 +18,5 @@ Welcome to the esgf-dashboard wiki!<div class="container" id="top">
    * total number of downloads related to a replicated file;<br>
    * average duration of the download time.</p>
 <p>All these metrics are visualized through intuitive and interactive widgets.</p>
-<h4><a href="https://github.com/ESGF/esgf-dashboard-ui">esgf-dashboard-ui repository →</a></h4>
+<h4><a href="https://github.com/ESGF/esgf-dashboard-ui">esgf-dashboard-ui github repository →</a></h4>
 <h4><a href="http://esgf-ui.cmcc.it:8080/esgf-dashboard-ui/pages/index.html">Visit the dashboard user interface →</a></h4>
