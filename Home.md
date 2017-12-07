@@ -1,5 +1,10 @@
 Welcome to the esgf-dashboard wiki!<div class="container" id="top">
       <h2>ESGF Dashboard</h2>
+<p>The ESGF Dashboard system provides a distributed and scalable monitoring framework responsible for capturing usage metrics at the single site level, at the ENES archive level and at the global ESGF level. The Dashboard collects and stores a high volume of heterogeneous metrics, covering aggregated cross and project-specific download statistics as well as the status of the federated archive in terms of published datasets, models and institutes involved.</p>
+<p>The Dashboard has a plug-in based architecture composed by (i) an Information Provider, responsible to collect an extended set of data usage information, (ii) a data warehouse system, (iii) a GUI to visualize statistics through a centralized approach.</p>
+
+
+
 <h3><a href="http://adm07.cmcc.it/esgf-desktop/HomeDesktop.action">Visit the dashboard →</a></h3>
 <p>The ESGF Dashboard extends the functionalities provided by the data node adding
 "monitoring-based" features. It extends the data node by providing a back-end
